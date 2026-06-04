@@ -1,0 +1,7 @@
+cd backend
+git init
+git add .
+git commit -m "backend ready"
+git branch -M main
+git remote add origin YOUR_BACKEND_REPO_URL
+git push -u origin main

@@ -1,0 +1,7 @@
+cd frontend
+git init
+git add .
+git commit -m "frontend ready"
+git branch -M main
+git remote add origin YOUR_FRONTEND_REPO_URL
+git push -u origin main
